@@ -1,0 +1,187 @@
+/* --- MANAGED FONT IMPORTS START (do not edit manually) --- */
+/* INTERNAL USE NAME: Heading */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/* --- MANAGED FONT IMPORTS END --- */
+
+/* @import url() FONT IMPORTS MUST ALWAYS BE AT THE VERY TOP OF THIS FILE, ABOVE THE TAILWIND IMPORTS — DO NOT DELETE THIS COMMENT */
+
+/* CRITICAL: THE FOLLOWING TAILWIND IMPORTS MUST NEVER BE DELETED OR REORDERED — DO NOT DELETE THIS COMMENT */
+@import './_designSystem/ds-f996916a-caa3-4b5b-8271-3b58b77a879d/index.css';
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* END TAILWIND IMPORTS — ALL OTHER CSS MUST GO BELOW THIS LINE */
+
+:root {
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-5: 20px;
+  --spacing-6: 24px;
+  --spacing-8: 32px;
+  --spacing-10: 40px;
+  --spacing-12: 48px;
+  --spacing-16: 64px;
+  --touch-target-min: 48px;
+  --touch-target-comfortable: 56px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-sheet-top: 24px 24px 0 0;
+  --radius-full: 9999px;
+  --device-width: 390px;
+  --device-height: 844px;
+  --background: #F1F5F9;
+  --surface: #FFFFFF;
+  --primary: #1E3A8A;
+  --accent: #FF5722;
+  --accent-light: #FFEDD5;
+  --text: #1E293B;
+  --text-secondary: #64748B;
+  --border: #DBDBDB;
+  --on-accent: #FFFFFF;
+}
+/*
+ * Otlan (عطلان) — single source of truth for color.
+ * Components must reference these variables (directly or via Tailwind tokens);
+ * never hardcode hex values anywhere else.
+ *
+ * Themes: light is the default. Set data-theme="dark" on <html> or any wrapper
+ * to switch a subtree to dark; data-theme="light" restores light inside dark.
+ */
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+  /* Core brand */
+  --primary: #1E3A8A;       /* app bar, icons, active nav, card borders */
+  --accent: #FF5722;        /* CTAs, GPS pins, "Fastest Arrival" badge, active states */
+  --accent-light: #FFEDD5;  /* selected service / active bid background */
+  --background: #F1F5F9;    /* screen background */
+  --surface: #FFFFFF;       /* cards, sheets, inputs, offer cards */
+  --text: #1E293B;          /* headings, names, fares */
+  --shadow: 0 2px 8px rgba(15, 23, 42, .08);
+  /* Supporting */
+  --on-primary: #FFFFFF;    /* white on blue — app bar, filled blue buttons */
+  --on-accent: #FFFFFF;     /* text/icons on --accent */
+  --primary-hover: #1A3278;
+  --primary-pressed: #152A66;
+  --primary-light: #DBEAFE;
+  --accent-hover: #F4511E;
+  --accent-pressed: #E64A19;
+  --text-secondary: #64748B;
+  --text-muted: #64748B;
+  --text-subtle: #94A3B8;
+  --border: #E2E8F0;
+  --divider: #CBD5E1;
+  --success: #16A34A;
+  --success-light: #DCFCE7;
+  --warning: #B45309;
+  --warning-light: #FEF3C7;
+  --error: #DC2626;
+  --error-light: #FEE2E2;
+  --scrim: rgba(15, 23, 42, .4);
+  /* Elevation — light uses the single brand shadow */
+  --shadow-card: var(--shadow);
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, .08);
+  --shadow-sm: var(--shadow);
+  --shadow-md: var(--shadow);
+  --shadow-lg: 0 4px 16px rgba(15, 23, 42, .08);
+  --shadow-xl: 0 8px 24px rgba(15, 23, 42, .08);
+  --shadow-sheet: 0 -4px 24px rgba(15, 23, 42, .08);
+  --shadow-fab: 0 6px 20px rgba(15, 23, 42, .08);
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  /* Core brand */
+  --background: #0D0E10;
+  --surface: #0F141B;
+  --primary: #4D67A3;
+  --accent: #FF7043;
+  --accent-light: rgba(255, 112, 67, .16);
+  --text: #DBDBDB;
+  --shadow: none;
+  /* Supporting */
+  --on-primary: #FFFFFF;    /* keep white on the app bar / filled blue buttons */
+  --on-accent: #0D0E10;
+  --primary-hover: #5A74B0;
+  --primary-pressed: #435A91;
+  --primary-light: rgba(77, 103, 163, .2);
+  --accent-hover: #FF8A65;
+  --accent-pressed: #F4511E;
+  --text-secondary: #9099AB;
+  --text-muted: #9099AB;
+  --text-subtle: #6B7385;
+  --border: rgba(77, 103, 163, .3);
+  --divider: rgba(77, 103, 163, .45);
+  --success: #4ADE80;
+  --success-light: rgba(74, 222, 128, .14);
+  --warning: #FBBF24;
+  --warning-light: rgba(251, 191, 36, .14);
+  --error: #F87171;
+  --error-light: rgba(248, 113, 113, .14);
+  --scrim: rgba(0, 0, 0, .6);
+  /* Elevation — shadows are invisible on dark, so cards get a 1px --border outline */
+  --shadow-card: 0 0 0 1px var(--border);
+  --shadow-xs: 0 0 transparent;
+  --shadow-sm: 0 0 transparent;
+  --shadow-md: 0 0 transparent;
+  --shadow-lg: 0 0 0 1px var(--border);
+  --shadow-xl: 0 0 0 1px var(--border);
+  --shadow-sheet: 0 -1px 0 0 var(--border);
+  --shadow-fab: 0 0 0 1px var(--border);
+}
+/* Aliases re-resolve inside every theme scope */
+:root,
+[data-theme] {
+  /* Legacy aliases (kept for backwards compatibility) */
+  --color-primary: var(--primary);
+  --color-accent: var(--accent);
+  --color-accent-light: var(--accent-light);
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-text-primary: var(--text);
+  --color-text-secondary: var(--text-secondary);
+  --color-border: var(--border);
+  --color-divider: var(--divider);
+  --color-on-primary: var(--on-primary);
+  --color-on-accent: var(--on-accent);
+  --color-success: var(--success);
+  --color-success-light: var(--success-light);
+  --color-warning: var(--warning);
+  --color-warning-light: var(--warning-light);
+  --color-error: var(--error);
+  --color-error-light: var(--error-light);
+}
+/* --- MANAGED TYPOGRAPHY VARS START (do not edit manually) --- */
+html {
+  --font-body: Cairo, Tahoma, Arial, sans-serif;
+  --font-heading: Cairo, Tahoma, Arial, sans-serif;
+}
+/* --- MANAGED TYPOGRAPHY VARS END --- */
+
+/* --- BASE TYPOGRAPHY START (do not edit manually) --- */
+@layer base {
+  body {
+    font-family: var(--font-body, inherit);
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading, var(--font-body, inherit));
+  }
+}
+/* --- BASE TYPOGRAPHY END --- */
+
+@layer base {
+  body,
+  [data-theme] {
+    background-color: var(--background);
+    color: var(--text);
+  }
+}

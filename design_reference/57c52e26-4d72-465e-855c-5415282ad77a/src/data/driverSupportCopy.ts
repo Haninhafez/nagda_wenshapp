@@ -1,0 +1,120 @@
+export const driverSupportCopy = {
+  ar: {
+    previewState: 'حالة المعاينة',
+    cancel: {
+      appBar: 'في الطريق للعميل',
+      openSheet: 'إلغاء الرحلة',
+      title: 'إلغاء الرحلة',
+      description: 'اختر سبب الإلغاء',
+      reasonsLabel: 'سبب الإلغاء',
+      reasons: ['العميل مش بيرد', 'العميل غير الموقع', 'مشكلة في الونش', 'سبب تاني'],
+      otherPlaceholder: 'اكتب السبب',
+      warning: 'الإلغاء المتكرر ممكن يأثر على تقييمك',
+      confirm: 'تأكيد الإلغاء',
+      confirming: 'جارٍ الإلغاء',
+      back: 'رجوع',
+      doneTitle: 'تم إلغاء الرحلة',
+      doneBody: 'أبلغنا العميل بالإلغاء.',
+      close: 'إغلاق',
+      mapLabel: 'خريطة المسار إلى العميل'
+    },
+    chat: {
+      online: 'في الطريق إليك',
+      call: 'اتصال بالعميل',
+      back: 'رجوع',
+      today: 'اليوم',
+      quickLabel: 'ردود سريعة',
+      quick: ['أنا في الطريق', 'وصلت', 'ممكن تبعتلي الموقع'],
+      placeholder: 'اكتب رسالة',
+      send: 'إرسال',
+      typing: 'يكتب…',
+      read: 'تمت القراءة',
+      autoReply: 'تمام، في انتظارك',
+      messagesLabel: 'الرسائل'
+    },
+    notifications: {
+      appBar: 'الإشعارات',
+      markAll: 'تحديد الكل كمقروء',
+      today: 'اليوم',
+      earlier: 'سابقاً',
+      unread: 'غير مقروء',
+      states: { list: 'قائمة', empty: 'فارغ' },
+      emptyTitle: 'لا توجد إشعارات',
+      emptyBody: 'ستظهر هنا الطلبات الجديدة والتذكيرات وتنبيهات حسابك.'
+    },
+    history: {
+      appBar: 'سجل الرحلات',
+      filtersLabel: 'تصفية الرحلات',
+      filters: { all: 'الكل', completed: 'مكتملة', cancelled: 'ملغاة' },
+      trips: (n: number) => `${n} رحلات`,
+      earnings: 'الأرباح',
+      fare: (n: number) => `${n} جنيه`,
+      completed: 'مكتملة',
+      cancelled: 'ملغاة',
+      noFare: '—',
+      from: 'من',
+      to: 'إلى',
+      emptyTitle: 'لا توجد رحلات',
+      emptyBody: 'لا توجد رحلات بهذا التصنيف حتى الآن.'
+    }
+  },
+  en: {
+    previewState: 'Preview state',
+    cancel: {
+      appBar: 'On the way',
+      openSheet: 'Cancel trip',
+      title: 'Cancel trip',
+      description: 'Choose a cancellation reason',
+      reasonsLabel: 'Cancellation reason',
+      reasons: ["Client isn't answering", 'Client changed location', 'Problem with the winch', 'Other reason'],
+      otherPlaceholder: 'Write the reason',
+      warning: 'Frequent cancellations may affect your rating',
+      confirm: 'Confirm cancellation',
+      confirming: 'Cancelling',
+      back: 'Back',
+      doneTitle: 'Trip cancelled',
+      doneBody: 'We let the client know.',
+      close: 'Close',
+      mapLabel: 'Route map to the client'
+    },
+    chat: {
+      online: 'On the way to you',
+      call: 'Call client',
+      back: 'Back',
+      today: 'Today',
+      quickLabel: 'Quick replies',
+      quick: ["I'm on the way", "I've arrived", 'Can you send me the location?'],
+      placeholder: 'Type a message',
+      send: 'Send',
+      typing: 'typing…',
+      read: 'Read',
+      autoReply: "Great, I'm waiting for you",
+      messagesLabel: 'Messages'
+    },
+    notifications: {
+      appBar: 'Notifications',
+      markAll: 'Mark all as read',
+      today: 'Today',
+      earlier: 'Earlier',
+      unread: 'Unread',
+      states: { list: 'List', empty: 'Empty' },
+      emptyTitle: 'No notifications',
+      emptyBody: 'New requests, reminders and account alerts will appear here.'
+    },
+    history: {
+      appBar: 'Trip history',
+      filtersLabel: 'Filter trips',
+      filters: { all: 'All', completed: 'Completed', cancelled: 'Cancelled' },
+      trips: (n: number) => `${n} trips`,
+      earnings: 'Earnings',
+      fare: (n: number) => `${n} EGP`,
+      completed: 'Completed',
+      cancelled: 'Cancelled',
+      noFare: '—',
+      from: 'From',
+      to: 'To',
+      emptyTitle: 'No trips',
+      emptyBody: 'There are no trips in this category yet.'
+    }
+  }
+};
